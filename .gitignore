@@ -1,5 +1,6 @@
 # Python-generated files
 __pycache__/
+.pytest_cache
 *.py[oc]
 build/
 dist/
@@ -9,5 +10,8 @@ wheels/
 # Virtual environments
 .venv
 
-# Default output file
-powersearch-dl_data.csv
+# Downloaded files
+*.csv
+
+# Local ballot measure cache (POWERSEARCH_DOWNLOAD_CACHE_DIR=./.cache)
+.cache/
